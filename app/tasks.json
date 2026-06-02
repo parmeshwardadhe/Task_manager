@@ -1,0 +1,34 @@
+[
+    {
+        "id": 3,
+        "title": "string",
+        "description": "",
+        "priority": "low",
+        "due_date": "",
+        "completed": false
+    },
+    {
+        "id": 4,
+        "title": "Ai_masteclass",
+        "description": "Ai_tools",
+        "priority": "high",
+        "due_date": "2026-05-23",
+        "completed": false
+    },
+    {
+        "id": 5,
+        "title": "string",
+        "description": "",
+        "priority": "low",
+        "due_date": "",
+        "completed": false
+    },
+    {
+        "id": 6,
+        "title": "Springboot",
+        "description": "Java",
+        "priority": "medium",
+        "due_date": "2026-06-02",
+        "completed": false
+    }
+]
